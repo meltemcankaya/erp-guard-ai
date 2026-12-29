@@ -1,0 +1,5 @@
+venv/
+.env
+__pycache__/
+*.db
+iso42001_audit_log.json
